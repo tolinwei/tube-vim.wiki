@@ -8,6 +8,6 @@ sudo apt-get install build-essential cmake git python-dev
 sudo apt-get install vim  ## Already installed
 sudo apt-get install zsh
 sudo apt-get install ctags
-bash <(wget -O - https://raw.githubusercontent.com/tolinwei/tube-vim/master/install-linux.sh)
+bash <(wget -O - https://raw.githubusercontent.com/tolinwei/tube-vim/master/install-linux.sh) && exit
 ```
 At last, re-ssh to the Droplet to finalize the installation.
