@@ -10,3 +10,4 @@ sudo apt-get install ctags
 bash <(wget -O - https://raw.githubusercontent.com/tolinwei/tube-vim/master/install-linux.sh)
 exit
 ```
+Then `exit` and re-login your remote server or re-open a new shell emulator.
